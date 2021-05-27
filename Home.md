@@ -19,7 +19,7 @@ gcloud compute ssh --project=<project_id> --zone=<project_zone> <vm_instance_nam
 - <vm_instance_name> - name of the compute engine.
 
 ***
-### Github Setup:
+### Git/GitHub Setup:
 Before doing the Go setup, We must first setup our git. By default git and gcloud are already installed along with the creation of this instance. To make sure that the git and gcloud are installed, run the commands below:
 ```
 gcloud -v
@@ -28,7 +28,7 @@ gcloud -v
 git version
 ```
 
-Refer to this link below, this will help us setup the git and GitHub connection to be able to clone/pull to the repositories or to do `go get` command.
+For git/github setup, refer to this link below. It will help us setup the connection between git and GitHub to be able to clone/pull to the repositories or to do `go get` command.
 
 
 ***
