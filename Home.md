@@ -21,7 +21,7 @@ gcloud compute ssh --project=<project_id> --zone=<project_zone> <vm_instance_nam
 ***
 
 ### Go setup:
-Go in the VM instance is already installed, But for those user who will use the VM for the first time, we need configure first the environment variables in order for it to run. This command will give us the location where the Go compiler is installed:
+Go in the VM instance is already installed, But for those user who will use the VM for the first time, we need configure first the environment variables in order for it to run. The command below will give us the location where the Go compiler is installed:
 ```
 which go
 ```
