@@ -64,7 +64,12 @@ go env
 ```
 go version
 ```
-
+7. Go to your personal directory (this is where you will put your files that you might need.)
+```
+cd /mnt/disks/data/${USER}
+```
+> NOTE:
+> We will try to avoid using our `$HOME` directory when using VM as this disk drive is already low in space. If you want to keep your files(regardless of its size), please use the `/mnt/disks/data/${USER}` directory instead.
 ***
 
 ### Docker and gcloud Setup (for container registry):
