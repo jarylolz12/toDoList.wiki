@@ -26,7 +26,7 @@ Go in the VM instance is already installed, But for those user who will use the 
 which go
 ```
 
-After confirming the Go location, we will go the `$HOME` directory and add set the Go environment variables in `/.profile` to be able to do Go commands. We will use `vim` in adding the Go environment variables but you can use any terminal based editor if you are not comfortable using `vim`.
+After confirming the Go location, we will go the `$HOME` directory and add the Go environment variables in `/.profile` to be able to do Go commands. We will use `vim` in adding the Go environment variables but you can use any terminal based editor if you are not comfortable using `vim`.
 
 The steps and commands below will help us setting up Go.
 1. Go to the `$HOME` directory
