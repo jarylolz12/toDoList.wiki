@@ -28,10 +28,9 @@ gcloud -v
 git version
 ```
 
-For Git/GitHub setup, refer to this link below. It will help us setup the connection between git and GitHub to be able to clone/pull to the repositories or to do `go get` command.
-```
-https://drive.google.com/drive/u/0/folders/1xmeA9RVOaifa5rNxfiMLpqeEdO34QW7C
-```
+For Git/GitHub setup, refer to this link below. It will help us setup the connection between Git and GitHub to be able to clone/pull to the repositories or to do `go get` command.
+
+[https://drive.google.com/drive/u/0/folders/1xmeA9RVOaifa5rNxfiMLpqeEdO34QW7C](https://drive.google.com/drive/u/0/folders/1xmeA9RVOaifa5rNxfiMLpqeEdO34QW7C)
 
 ***
 
