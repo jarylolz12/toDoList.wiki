@@ -96,11 +96,11 @@ sudo usermod -a -G docker ${USER}
 cd $HOME && \
 cd .. && \
 cd zje-arr && \
-sudo cp credentials.json $HOME && \
-cd $HOME
+sudo cp credentials.json /mnt/disks/data/${USER} && \
+cd /mnt/disks/data/${USER}
 ```
 
-3. Check if the `credentials.json`(VM's service acount credential) is successfully copied to your `$HOME` directory:
+3. Check if the `credentials.json`(VM's service acount credential) is successfully copied to `/mnt/disks/data/${USER}` directory:
 ```
 ls
 ```
