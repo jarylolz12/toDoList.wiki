@@ -1,6 +1,6 @@
 # Infra Docs
 
-This Documentation are some of the works of the DevOps that covers the ff:
+This Documentation are some of the works of the DevOps that covers the following:
 
  - Manual Deployment of the projects
  - Migration in Database
@@ -18,24 +18,18 @@ gcloud compute ssh --project=<project_id> --zone=<project_zone> <vm_instance_nam
 - <project_zone> - google cloud project zone.
 - <vm_instance_name> - name of the compute engine.
 
->**Eggsample**: gcloud compute ssh --project=blaggo-training --zone=us-central-1 my-default-instance 
-
-
 ***
 
 ### Go setup:
-Go in the VM instance is already installed, But for those user who will use the VM for the first time, we need configure first the environment variables in order for it to run.
-
-This command will give us the location where the Go compiler is installed.
+Go in the VM instance is already installed, But for those user who will use the VM for the first time, we need configure first the environment variables in order for it to run. This command will give us the location where the Go compiler is installed:
 ```
 which go
 ```
 
 After confirming the Go location, we will go the `$HOME` directory and add set the Go environment variables in `/.profile` to be able to do Go commands. We will use `vim` in adding the Go environment variables but you can use any terminal based editor if you are not comfortable using `vim`.
 
-The commands below will do the following:
-
-1. Redirect to the `$HOME` directory:
+The steps and commands below will help us setting up Go.
+1. Go to the `$HOME` directory
 ```
 cd $HOME
 ```
@@ -49,7 +43,7 @@ ls -la
 ```
 vim .profile
 ```
-> **WARNING:** when we are inside the `.profile`, do not edit/change any of the default scripts otherwise the entire setup will not work properly.
+> **WARNING!:** when we are inside the `.profile`, do not edit/change any of the default scripts otherwise the entire setup will not work properly.
 
 4. Add the Go environment variables at the last line of the file then save:
 ```
@@ -59,22 +53,21 @@ export PATH=$GOPATH/bin:$GOROOT/bin:$PATH
 ```
 
 5. Go commands will not work just yet, we have to update the VM about the changes in `.profile`. To do this we have to:
-
 ```
 source ~/.profile
 ```
-6. Verify if Go is completely configured by doing:
+
+6. Verify if Go is completely configured by either doing:
 ```
 go env
 ```
-or
 ```
 go version
 ```
 
 ***
 
-### Docker Setup (for container registry):
+### Docker and gcloud Setup (for container registry):
 Docker in VM instance is also installed but we have to configure the Docker first in order for it to run. To confirm/verify the installation/version of Docker, use:
 ```
 docker -v
@@ -82,13 +75,16 @@ docker -v
 
 After confirming the version/installation of Docker, we need to add our user in `docker groups`, copy the VM's service account in `$HOME` directory, authenticate the VM's service account in gcloud SDK, integrate the Docker to Google cloud, and enable the container registry API.
 
-The commands below will do the following:
+The steps and commands below will help us setting up Docker and gcloud:
+
+**_DOCKER_**
 
 1. Add the the `$USER` to Docker groups:
 ```
 sudo usermod -a -G docker ${USER}
 ```
 >**NOTE:** If password is asked just input your local computer's password
+
 
 2. Copy the VM's service account to the `$HOME` directory:
 ```
@@ -98,11 +94,14 @@ cd zje-arr && \
 sudo cp credentials.json $HOME && \
 cd $HOME
 ```
+
 3. Check if the `credentials.json`(VM's service acount credential) is successfully copied to your `$HOME` directory:
 ```
 ls
 ```
 > **NOTE:** In order to execute the next command successfully, you must be in `$HOME` directory and copied the `credentials.json` file in the same directory.
+
+**_GCLOUD_**
 
 4. Authenticate the VM's service account in our gcloud SDK:
 ```
@@ -118,6 +117,7 @@ gcloud init
 ```
 gcloud auth configure-docker
 ```
+
 7. Enable the google cloud container registry API:
 ```
 gcloud services enable containerregistry.googleapis.com
