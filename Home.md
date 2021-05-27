@@ -77,7 +77,7 @@ Docker in VM instance is also installed but we have to configure the Docker firs
 docker -v
 ```
 
-After confirming the version/installation of Docker, we need to add our user in `docker groups`, copy the VM's service account in `$HOME` directory, authenticate the VM's service account in VM's gcloud SDK, integrate the Docker to Google Cloud, and enable the container registry API in google cloud.
+After confirming the version/installation of Docker, we need to add our user in `docker groups`, copy the VM's service account in `$HOME` directory, authenticate the VM's service account in gcloud SDK, integrate the Docker to Google cloud, and enable the container registry API.
 
 The commands below will do the following:
 
@@ -110,7 +110,7 @@ Then, configure the gcloud SDK using the VM's credentials and follow the instruc
 gcloud init
 ```
 
-Afterwards, Integrate the Docker into our google cloud:
+Afterwards, authenticate the Docker into our google cloud:
 ```
 gcloud auth configure-docker
 ```
