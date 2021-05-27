@@ -68,8 +68,8 @@ go version
 ```
 cd /mnt/disks/data/${USER}
 ```
-> NOTE:
-> We will try to avoid using our `$HOME` directory when using VM as this disk drive is already low in space. If you want to keep your files(regardless of its size), please use the `/mnt/disks/data/${USER}` directory instead.
+> **NOTE**:
+> We will try to avoid using our `$HOME` directory in VM as this disk drive is already low in space. If you have a large file in your `$HOME` directory or if you want to keep your files(regardless of its size), please use the `/mnt/disks/data/${USER}` directory otherwise the files you keep in `$HOME` directory will be deleted.
 ***
 
 ### Docker and gcloud Setup (for container registry):
