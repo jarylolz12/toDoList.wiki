@@ -63,9 +63,8 @@ vim .profile
 ```
 > **WARNING!:** when we are inside the `.profile`, do not edit/change any of the default scripts otherwise the entire setup will not work properly.
 
-4. Add the Go environment variables at the last line of the file then save:
+4. Add the Go environment variables at the last line of the `.profile` then save:
 ```
-
 export GOPATH=/mnt/disks/data/go
 export PATH=$GOPATH/bin/
 ```
