@@ -6,7 +6,7 @@ This Documentation are some of the works of the DevOps that covers the following
  - Migration in Database
  - VM setup for new devs
 
-This VM instance was created for manual deployment and other operations that would require time/day to finish without using the Dev's local machine for executing.
+This VM instance was created for manual deployment and other operations that would require time/day to finish without using the Dev's local machine for executing. ex. data scraping
 
 ## VM setup for new devs
 
