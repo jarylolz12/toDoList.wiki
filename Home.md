@@ -92,7 +92,10 @@ go version
 cd /mnt/disks/data/${USER}
 ```
 > **NOTE**:
-> We will try to avoid using our `$HOME` directory in VM as this disk drive is already low in space. If you have a large file in your `$HOME` directory or if you want to keep your files(regardless of its size), please use the `/mnt/disks/data/${USER}` directory otherwise the files you keep in `$HOME` directory will be deleted.
+>
+> our go directory can be found here `/mnt/disks/data/go` we have to make our go package in one directory in order to save the VM's space.
+>
+> We will try to avoid using our `$HOME` directory in VM as this disk drive is already low in space. Optionally, we can keep our VM's credential(.json file) in our `$HOME` directory. If you have a large file in your `$HOME` directory or if you want to keep your files(regardless of its size), use the `/mnt/disks/data/${USER}` directory.
 ***
 
 ### Docker and gcloud Setup (for container registry):
