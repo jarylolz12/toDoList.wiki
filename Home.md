@@ -37,11 +37,13 @@ For Git/GitHub setup, refer to this link below. It will help us setup the connec
 ***
 
 ### Go setup:
-Go in the VM instance is already installed, But for those user who will use the VM for the first time, we need configure first the environment variables in order for it to run. The command below will give us the location where the Go compiler is installed:
+Go in the VM instance is already installed, But for those user who will use the VM for the first time, we need configure first the environment variables in order for it to run. The commands below will give us the location where the Go compiler is installed:
 ```
 which go
 ```
-
+```
+cd /usr/local/ && ls
+```
 After confirming the Go location, we will go the `$HOME` directory and add the Go environment variables in `/.profile` to be able to do Go commands. We will use `vim` in adding the Go environment variables but you can use any terminal based editor if you are not comfortable using `vim`.
 
 The steps and commands below will help us setting up Go.
@@ -55,7 +57,7 @@ cd $HOME
 ls -la 
 ```
 
-3. Edit the `.profile`:
+3. Once found, edit the `.profile`:
 ```
 vim .profile
 ```
@@ -63,12 +65,17 @@ vim .profile
 
 4. Add the Go environment variables at the last line of the file then save:
 ```
-export GOROOT=/usr/local/go
+
 export GOPATH=/mnt/disks/data/go
+export PATH=$GOPATH/bin/
+```
+optionally, we can define the $GOROOT:
+```
+export GOROOT=/usr/local/go
 export PATH=$GOPATH/bin:$GOROOT/bin:$PATH
 ```
 
-5. Go commands will not work just yet, we have to update the VM about the changes in `.profile`. To do this we have to:
+5. Update the VM about the changes in `.profile`.:
 ```
 source ~/.profile
 ```
