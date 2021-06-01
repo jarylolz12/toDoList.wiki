@@ -10,7 +10,7 @@ This VM instance was created for manual deployment and other operations that wou
 
 ## VM setup for new devs
 
-Before connecting to the instance, Make sure you authenticate your service account in your gcloud SDK local machine.
+Before connecting to the instance, Make sure you authenticate the VM's service account in your gcloud SDK local machine. The service account file(credentials.json) is pinned and can be located in our telegram backend page.
 ### Connect to VM via gcloud command:
 ```
 gcloud compute ssh --project=<project_id> --zone=<project_zone> <vm_instance_name>
