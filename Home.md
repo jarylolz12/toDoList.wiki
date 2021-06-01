@@ -57,13 +57,13 @@ cd $HOME
 ls -la 
 ```
 
-3. Once found, edit the `.profile`:
+3. Once found, edit the file:
 ```
 vim .profile
 ```
 > **WARNING!:** when we are inside the `.profile`, do not edit/change any of the default scripts otherwise the entire setup will not work properly.
 
-4. Add the Go environment variables at the last line of the `.profile` then save:
+4. Add the Go environment variables at the last line of the file then save:
 ```
 export GOPATH=/mnt/disks/data/go
 export PATH=$GOPATH/bin/
@@ -94,7 +94,7 @@ cd /mnt/disks/data/${USER}
 >
 > our go directory can be found here `/mnt/disks/data/go` we have to make our go package in one directory in order to save the VM's space.
 >
-> We will try to avoid using our `$HOME` directory in VM as this disk drive is already low in space. Optionally, we can keep our VM's credential(.json file) in our `$HOME` directory. If you have a large file in your `$HOME` directory or if you want to keep your files(regardless of its size), use the `/mnt/disks/data/${USER}` directory.
+> We will try to avoid using our `$HOME` directory in VM as this disk drive is already low in space. If you have a large file in your `$HOME` directory or if you want to keep your files(regardless of its size), use the `/mnt/disks/data/${USER}` directory.
 ***
 
 ### Docker and gcloud Setup (for container registry):
